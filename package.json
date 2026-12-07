@@ -1,0 +1,27 @@
+{
+  "name": "dsh-agent-bridge",
+  "version": "0.1.0",
+  "description": "dsh 插件：ask_claude 把活派给 Claude Code（后台 claude -p）或请它复核，结果在对话里画成 Claude 卡片；claude_usage 看 Claude 额度",
+  "type": "module",
+  "private": true,
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

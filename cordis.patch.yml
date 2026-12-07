@@ -1,0 +1,7 @@
+# Bundle patch layer：装入本插件。浏览器半（lib/client.js，ask_claude 卡片）由 package.json 的 dsh.client + exports["./client"] 自动加载，不用第二行。
+- insert:
+    - id: agent-bridge
+      name: dsh-agent-bridge
+      config:
+        claudePath: /usr/local/bin/claude
+        timeoutMinutes: 30
